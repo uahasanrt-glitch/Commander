@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o project (2).zip
+      - run: unzip -o project.zip
       - run: bash setup.sh
       - uses: actions/setup-java@v4
         with:
